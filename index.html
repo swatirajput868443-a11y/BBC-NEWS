@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="96Talurakhi Virus: Latest updates on the dangerous malware exploiting firewall drivers, causing massive data leaks worldwide. Real-time discussion, expert tips & protection guide."/>
+    <meta name="keywords" content="96talurakhi, 96talurakhi virus, malware, firewall breach, data leak, cybersecurity, TheTretiyGlaz, supply chain attack"/>
+    <meta name="robots" content="index, follow"/>
+    <meta name="google-site-verification" content="0ubbaTfphIeqfnvdredrhMmFHsGUny96he_UbRy6MfE" />
+    <title>BBC News Discussion — 96Talurakhi Virus</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=BBC+Reith+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bbc-red: #B80000;
+            --bbc-dark: #222;
+            --bbc-grey: #f6f6f6;
+            --online-green: #00c853;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'BBC Reith Sans', Arial, sans-serif;
+            background: #fff;
+            color: #222;
+            line-height: 1.6;
+        }
+        .header {
+            background: var(--bbc-red);
+            color: white;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        .header h1 {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 1fr 340px;
+            gap: 30px;
+        }
+        @media (max-width: 992px) {
+            .container { grid-template-columns: 1fr; }
+            .sidebar { order: -1; }
+        }
+
+        /* Main Content */
+        .main {
+            background: white;
+        }
+        .title-block {
+            border-left: 6px solid var(--bbc-red);
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+        .title-block h2 {
+            font-size: 2.2rem;
+            margin: 10px 0;
+            line-height: 1.2;
+        }
+        .title-block .byline {
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        /* Chat Bubbles */
+        .chat {
+            background: var(--bbc-grey);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+        .message {
+            display: flex;
+            margin-bottom: 20px;
+            max-width: 90%;
+        }
+        .message.right { margin-left: auto; flex-direction: row-reverse; }
+        .bubble {
+            background: white;
+            padding: 14px 18px;
+            border-radius: 18px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        .bubble::after {
+            content: '';
+            position: absolute;
+            width: 0; height: 0;
+            border: 8px solid transparent;
+        }
+        .bubble.blue { background: #e7f3ff; }
+        .bubble.blue::after { border-left-color: #e7f3ff; left: -12px; top: 15px; }
+        .bubble.red { background: #ffebee; }
+        .bubble.red::after { border-right-color: #ffebee; right: -12px; top: 15px; }
+        .bubble.green { background: #e8f5e9; }
+        .bubble.green::after { border-left-color: #e8f5e9; left: -12px; top: 15px; }
+        .bubble.purple { background: #f3e5f5; }
+        .bubble.purple::after { border-right-color: #f3e5f5; right: -12px; top: 15px; }
+
+        .avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 12px;
+            flex-shrink: 0;
+        }
+        .blue   { background: #0066cc; }
+        .red    { background: #cc0000; }
+        .green  { background: #00802b; }
+        .purple { background: #6a1b9a; }
+
+        .meta {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 6px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background: white;
+        }
+        .box {
+            background: #fafafa;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .box h3 {
+            color: var(--bbc-red);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        .participants li {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .online { color: var(--online-green); font-weight: bold; }
+
+        .btn-scan {
+            background: var(--bbc-red);
+            color: white;
+            border: none;
+            padding: 14px 20px;
+            font-size: 1.1rem;
+            width: 100%;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        .btn-scan:hover { background: #9b0000; }
+
+        /* Blog Section */
+        .blog {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 3px solid var(--bbc-red);
+        }
+        .blog article {
+            margin-bottom: 40px;
+        }
+        .blog h3 {
+            font-size: 1.8rem;
+            color: var(--bbc-dark);
+            margin-bottom: 15px;
+        }
+        .blog p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #111;
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container" style="grid-template-columns:1fr;max-width:1280px;">
+            <h1>BBC News Discussion — 96Talurakhi Virus</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Main Discussion Area -->
+        <section class="main">
+
+            <div class="title-block">
+                <h2>96Talurakhi Virus: Computer Malware Linked to Firewall Breaches and Personal Data Leaks</h2>
+                <div class="byline">By International Desk | Updated April 2025</div>
+            </div>
+
+            <div class="chat">
+
+                <div class="message">
+                    <div class="avatar blue">JS</div>
+                    <div>
+                        <div class="bubble blue">
+                            Has anyone else seen the BBC feature on 96Talurakhi? The supply-chain angle is worrying.
+                        </div>
+                        <div class="meta">J. Singh • 10:12 • Warsaw</div>
+                    </div>
+                </div>
+
+                <div class="message right">
+                    <div class="avatar red">AM</div>
+                    <div>
+                        <div class="bubble red">
+                            My company found unusual outbound traffic last week. We patched drivers and saw immediate improvement.
+                        </div>
+                        <div class="meta">A. Moore • 10:15 • Singapore</div>
+                    </div>
+                </div>
+
+                <div class="message">
+                    <div class="avatar green">YK</div>
+                    <div>
+                        <div class="bubble green">
+                            Does TheTretiyGlaz tool look legitimate? Anyone tried it in a sandbox yet?
+                        </div>
+                        <div class="meta">Y. Khan • 10:18 • Frankfurt</div>
+                    </div>
+                </div>
+
+                <div class="message right">
+                    <div class="avatar purple">LD</div>
+                    <div>
+                        <div class="bubble purple">
+                            Be cautious — download only from verified government advisories. We've seen trojanized “fix” tools before.
+                        </div>
+                        <div class="meta">L. Dubois • 10:21 • Brussels</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Blog / Article Section -->
+            <div class="blog">
+                <h2>Latest Analysis: Understanding the 96Talurakhi Threat</h2>
+
+                <article>
+                    <h3>What Exactly is 96Talurakhi Virus?</h3>
+                    <p><strong>96Talurakhi</strong> is a highly sophisticated malware campaign first detected in early 2025 that exploits zero-day vulnerabilities in widely used firewall and network drivers. Security researchers have linked it to state-level actors due to its advanced persistence mechanisms and supply-chain infiltration tactics.</p>
+                    <p>The malware creates hidden tunnels that bypass traditional firewalls, allowing attackers to exfiltrate sensitive personal and corporate data undetected for months.</p>
+                </article>
+
+                <article>
+                    <h3>How to Detect 96Talurakhi on Your System</h3>
+                    <p>Common indicators include:</p>
+                    <ul style="margin:20px 0; padding-left:40px;">
+                        <li>Unusual outbound connections to Eastern European or Asian IPs</li>
+                        <li>Sudden spikes in network driver CPU usage</li>
+                        <li>Modified or unsigned driver files in System32</li>
+                        <li>Failed integrity checks on Windows firewall components</li>
+                    </ul>
+                    <p>Tools like Microsoft Sysinternals Autoruns and Wireshark are recommended for manual inspection.</p>
+                </article>
+
+                <article>
+                    <h3>Immediate Steps if You Suspect 96Talurakhi Infection</h3>
+                    <ol style="margin:20px 0; padding-left:40px;">
+                        <li>Disconnect the affected machine from the internet</li>
+                        <li>Run full scans with up-to-date ESET NOD32 or Kaspersky</li>
+                        <li>Apply emergency patches from your firewall vendor</li>
+                        <li>Enable MFA on all accounts immediately</li>
+                        <li>Report the incident to your national CERT</li>
+                    </ol>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="box">
+                <h3>Active participants</h3>
+                <ul class="participants">
+                    <li><span>JS J. Singh</span> <span class="online">online</span></li>
+                    <li><span>AM A. Moore</span> <span class="online">online</span></li>
+                    <li><span>YK Y. Khan</span> <span class="online">online</span></li>
+                    <li><span>LD L. Dubois</span> <span>5m ago</span></li>
+                </ul>
+            </div>
+
+            <div class="box">
+                <h3>Guidelines</h3>
+                <ul style="font-size:0.95rem; line-height:1.8;">
+                    <li>Share verified info only</li>
+                    <li>No phishing links or downloads</li>
+                    <li>Report suspicious activity to local CERT</li>
+                </ul>
+            </div>
+
+            <div class="box">
+                <h3>Quick actions</h3>
+                <button class="btn-scan">Run network scan</button>
+                <div style="background:#fff;padding:15px;border-radius:6px;">
+                    <strong>Mitigation tips</strong><br><br>
+                    • Keep all drivers updated<br>
+                    • Use reputable antivirus<br>
+                    • Monitor outbound traffic<br>
+                    • Enable Windows Defender Firewall logging
+                </div>
+            </div>
+
+        </aside>
+    </div>
+
+    <footer>
+        © 2025 BBC News Style Discussion Forum • This is a static educational demo • No data is collected
+    </footer>
+</body>
+</html>
